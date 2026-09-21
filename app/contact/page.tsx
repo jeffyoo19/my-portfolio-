@@ -8,7 +8,7 @@ export default function Contact() {
           <p className="text-cyan-400 font-mono text-xs tracking-widest uppercase mb-3">Get in touch</p>
           <h1 className="text-5xl font-extrabold mb-4">Contact Me</h1>
           <p className="text-gray-400 text-lg max-w-xl">
-            Open to research collaborations, industry projects, consulting, or just a good conversation
+            Open to research collaborations, industry projects,  or just a good conversation
             about AI and automation.
           </p>
         </div>
